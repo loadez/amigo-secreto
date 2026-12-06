@@ -1,0 +1,34 @@
+{
+  "name": "amigo-secreto",
+  "version": "1.0.0",
+  "description": "Sorteio de amigo secreto com cartões surpresa compartilháveis por link.",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "puppeteer-core": "^25.19.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
